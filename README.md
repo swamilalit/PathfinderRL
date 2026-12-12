@@ -64,10 +64,10 @@ from pathfinder.env import GridWorld
 from pathfinder.agents import train
 from pathfinder.solve import rollout, value_iteration
 
-env = GridWorld()                         # fixed version
-_, Q_star = value_iteration(env)          # exact optimum
-run = train(env, "q_learning", seed=0)    # or "sarsa"
-print(rollout(env, run["Q"]))             # {'return': 27.0, 'steps': 10, 'reached_goal': True, ...}
+env = GridWorld()  # fixed version
+_, Q_star = value_iteration(env)  # exact optimum
+run = train(env, "q_learning", seed=0)  # or "sarsa"
+print(rollout(env, run["Q"]))  # {'return': 27.0, 'steps': 10, 'reached_goal': True, ...}
 ```
 
 ## Layout
